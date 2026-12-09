@@ -1,8 +1,9 @@
 # Marco Ferrera
+Desenvolvo ferramentas para Windows e Android a partir de problemas que encontro na prática, da organização de documentos à produção musical. Entre meus projetos estão o Mirandatune, afinador para Android; o DocOrganizer, organizador de documentos para Windows; e a Pauta de Bateria, em desenvolvimento, que busca transformar gravações de bateria em partituras editáveis a partir do REAPER.
 
-**Desenvolvo ferramentas locais para Windows** — programas que rodam na sua máquina, sem mandar seus dados para a nuvem.
+Uso IA como apoio na pesquisa e na programação. Defino os requisitos, testo as ferramentas no meu próprio fluxo de trabalho e ajusto o que não funciona. Nos projetos que lidam com áudio ou documentos, priorizo o processamento no próprio dispositivo.
 
-Estudante de **Inteligência Artificial** na UNIVESP (1º semestre).
+Sou estudante do Bacharelado em Inteligência Artificial na UNIVESP, no 1º semestre.
 
 Hoje desenvolvo estes projetos de forma independente, da concepção à implementação, com foco em software que funciona offline: sem conta, sem assinatura e sem nuvem.
 
